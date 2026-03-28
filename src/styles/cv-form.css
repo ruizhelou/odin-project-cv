@@ -1,0 +1,59 @@
+.form-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 300px;
+    max-width: 300px;
+    padding: 20px;
+    border: 1px solid black;
+    margin: auto;
+}
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.button-group {
+    display: flex;
+    gap: 5px;
+}
+
+.form-button {
+    width: 100%;
+    font-size: 1rem;
+    border-style: none;
+    padding: 2px;
+    margin: 5px 0px 5px 0px;
+    border-radius: 10px;
+}
+
+.form-button:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.add-button, .submit-button {
+    background-color: var(--submit-color);
+    color: white;
+}
+
+.clear-button {
+    background-color: var(--remove-color);
+    color: white;
+}
+
+textarea {
+  resize: vertical;
+  font-size: 1rem;
+}
+input {
+    font-size: 1rem;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    word-break: break-word;
+}

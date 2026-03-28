@@ -1,0 +1,64 @@
+li {
+  list-style-type: none;
+}
+
+.section-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 30px;
+}
+
+.section-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.date-range {
+    color: gray;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icon {
+    width: 20px;
+}
+
+.remove-button, .edit-button {
+    position: absolute;
+    width: 100px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    top: 0px;
+    right: 0px;
+    font-size: 1rem;
+    border-style: none;
+    border-radius: 10px;
+}
+
+.remove-button:hover, .edit-button:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.edit-button {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.remove-button {
+    background-color: var(--remove-color);
+    color: white;
+}
+
+.bullet-list {
+    list-style-type: disc;
+    list-style-position: inside;
+}

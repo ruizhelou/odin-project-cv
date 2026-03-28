@@ -1,0 +1,9 @@
+.cv-container {
+    display: flex;
+    gap: 20px;
+}
+
+.cv-container:nth-last-child(n + 2) {
+    border-bottom: 1px solid lightgray;
+    padding-bottom: 30px;
+}
